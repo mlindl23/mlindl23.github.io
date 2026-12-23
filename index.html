@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Haewon Cho — HUFS undergraduate researching model reliability and robustness, representation learning, and reasoning.">
+<meta name="color-scheme" content="light">
+<title>Haewon Cho | Research</title>
+<style>
+:root { --text:#33383f; --heading:#23282f; --muted:#626b75; --link:#315f88; --line:#e4e7eb; --offset:108px; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:var(--offset); }
+body { margin:0; background:#fff; color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; font-size:16px; line-height:1.75; -webkit-font-smoothing:antialiased; }
+.container { width:min(850px,calc(100% - 48px)); margin-inline:auto; }
+a { color:var(--link); text-underline-offset:4px; }
+a:hover { text-decoration:underline; }
+a:focus-visible { outline:2px solid var(--link); outline-offset:5px; }
+.skip-link { position:absolute; top:-100px; left:24px; padding:8px 16px; background:#fff; z-index:20; }
+.skip-link:focus { top:8px; }
+header { position:sticky; top:0; z-index:10; background:#fff; border-bottom:1px solid var(--line); }
+.header-inner { display:flex; align-items:center; justify-content:space-between; gap:24px; min-height:78px; }
+.name { color:var(--heading); font-size:17px; font-weight:650; text-decoration:none; white-space:nowrap; }
+nav { display:flex; gap:26px; }
+nav a { font-size:14px; text-decoration:none; }
+main { padding-top:68px; padding-bottom:72px; }
+section + section { margin-top:48px; padding-top:40px; border-top:1px solid var(--line); }
+h1,h2,h3 { color:var(--heading); line-height:1.4; }
+h1 { margin:0 0 8px; font-size:clamp(32px,5vw,40px); font-weight:650; letter-spacing:-1px; }
+h2 { margin:0 0 28px; font-size:23px; font-weight:600; letter-spacing:-.35px; }
+h3 { margin:0; font-size:17px; font-weight:600; }
+p { margin:0 0 16px; }
+strong { font-weight:600; }
+#about { padding:28px; }
+#about h1 { color:#111; margin-bottom:10px; }
+#about > p:not(.subtitle) { font-size:17px; line-height:1.85; }
+#about > p:last-child { margin-bottom:0; }
+.subtitle { color:var(--muted); margin-bottom:14px; font-size:18px; }
+.contact { display:flex; flex-wrap:wrap; align-items:center; gap:12px 20px; margin:0 0 36px; padding:0; list-style:none; font-size:17px; }
+.contact a { display:inline-flex; align-items:center; gap:8px; text-decoration:none; }
+.contact li { display:flex; align-items:center; }
+.contact li + li { border-left:1px solid var(--muted); padding-left:20px; }
+.contact svg { flex-shrink:0; }
+.github-link { display:inline-flex; align-items:center; }
+.github-link svg { display:block; fill:currentColor; }
+footer { border-top:1px solid var(--line); padding-block:24px; color:var(--muted); font-size:13px; }
+footer p { margin:0; }
+.entry-heading { display:flex; justify-content:space-between; align-items:baseline; gap:20px; }
+.date { flex-shrink:0; margin:0; color:var(--muted); font-size:14px; text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+.role { margin:6px 0 0; color:var(--muted); font-size:14px; }
+.advisor { margin:0 0 16px; font-size:14px; color:var(--muted); }
+.research-description { margin-top:16px; margin-bottom:0; }
+.publication h3 { margin-bottom:12px; }
+.authors { margin-bottom:6px; font-size:15px; }
+.venue { margin-bottom:12px; color:var(--muted); font-size:15px; }
+.result { margin-bottom:0; font-size:15px; }
+.project + .project { margin-top:34px; padding-top:30px; border-top:1px solid var(--line); }
+.project h3 a { text-decoration:none; }
+.project h3 a:hover { text-decoration:underline; }
+.project-description { margin-top:16px; }
+.project-meta { margin:6px 0 0; color:var(--muted); font-size:14px; line-height:1.7; }
+@media (max-width:640px) {
+  :root { --offset:132px; }
+  .container { width:calc(100% - 40px); }
+  .header-inner { align-items:flex-start; flex-direction:column; gap:10px; padding-block:15px; }
+  nav { justify-content:space-between; width:100%; gap:12px; }
+  nav a { font-size:13px; }
+  main { padding-top:42px; padding-bottom:48px; }
+  section + section { margin-top:36px; padding-top:30px; }
+  h2 { font-size:21px; margin-bottom:24px; }
+  .entry-heading { flex-wrap:wrap; gap:6px 12px; }
+  .entry-heading h3 { flex:1 1 240px; }
+  .date { margin-left:auto; }
+  #about { padding:22px 18px; }
+  #about > p:not(.subtitle) { font-size:16px; }
+  .subtitle { font-size:15px; }
+  .contact { font-size:16px; margin-bottom:28px; }
+}
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header>
+  <div class="container header-inner">
+    <a class="name" href="#about">Haewon Cho</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#projects">Projects</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="container">
+  <section id="about" aria-labelledby="about-heading">
+    <h1 id="about-heading">Haewon Cho</h1>
+    <p class="subtitle">Undergraduate student at Hankuk University of Foreign Studies</p>
+    <ul class="contact" aria-label="Contact links">
+      <li><a href="mailto:hcho12977@hufs.ac.kr">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+        <span>Email</span>
+      </a></li>
+      <li>
+        <a class="github-link" href="https://github.com/mlindl23" aria-label="GitHub profile" title="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" width="23" height="23" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M12 .75a11.25 11.25 0 0 0-3.558 21.923c.563.104.768-.244.768-.542 0-.267-.01-.975-.015-1.913-3.13.68-3.79-1.508-3.79-1.508-.512-1.3-1.25-1.646-1.25-1.646-1.022-.7.078-.686.078-.686 1.13.08 1.724 1.16 1.724 1.16 1.005 1.723 2.637 1.225 3.279.937.102-.728.393-1.225.715-1.507-2.498-.284-5.124-1.25-5.124-5.562 0-1.229.44-2.233 1.16-3.02-.116-.285-.503-1.43.11-2.98 0 0 .945-.303 3.094 1.153a10.79 10.79 0 0 1 5.632 0c2.148-1.456 3.092-1.153 3.092-1.153.614 1.55.227 2.695.111 2.98.722.787 1.159 1.791 1.159 3.02 0 4.324-2.63 5.275-5.136 5.554.404.349.765 1.038.765 2.092 0 1.511-.014 2.73-.014 3.1 0 .3.203.65.774.54A11.251 11.251 0 0 0 12 .75Z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+      </li>
+    </ul>
+    <p>I am an undergraduate student at Hankuk University of Foreign Studies (HUFS), double majoring in <strong>International Economics and Law</strong> and <strong>Language &amp; AI</strong>. I will be an exchange student at the University of Texas at Dallas in Spring 2027.</p>
+    <p>My research interests lie in <strong>model reliability and robustness, representation learning, and reasoning</strong>. I am interested in understanding and improving model behavior, with the broader goal of developing trustworthy AI systems.</p>
+
+  </section>
+  <section id="research" aria-labelledby="research-heading">
+    <h2 id="research-heading">Research experience</h2>
+    <article>
+      <div class="entry-heading">
+        <h3>DILAB, Hankuk University of Foreign Studies</h3>
+        <p class="date"><time datetime="2025-09">Sep 2025</time> – <time datetime="2026-08">Aug 2026</time></p>
+      </div>
+      <p class="role">Undergraduate Research Intern</p>
+      <p class="advisor">Advisor: Professor Seungtaek Choi</p>
+      <p class="research-description">Conducted research on LLM reliability and evaluation, focusing on model robustness, systematic biases, and faithfulness. Designed and conducted experiments to characterize model behavior, analyze performance variability, and identify failure patterns.</p>
+    </article>
+  </section>
+  <section id="publications" aria-labelledby="publications-heading">
+    <h2 id="publications-heading">Publications</h2>
+    <article class="publication">
+      <h3>HUFS-DILAB at WMT 2026 Automated Translation Quality Evaluation Task 1: Language-Pair Prompt Routing for Error Span Annotation</h3>
+      <p class="authors">Jisoo Jang, <strong>Haewon Cho</strong>, and Seungtaek Choi</p>
+      <p class="venue"><em>Proceedings of the Eleventh Conference on Machine Translation (WMT), co-located with EMNLP 2026.</em></p>
+      <p class="result">2nd place in WMT 2026 Automated Translation Quality Evaluation Shared Task, Task 1: Error Span Annotation.</p>
+    </article>
+  </section>
+  <section id="projects" aria-labelledby="projects-heading">
+    <h2 id="projects-heading">Selected projects</h2>
+    <article class="project">
+      <div class="entry-heading">
+        <h3><a href="https://github.com/mlindl23/Conshift">ConShift: Multi-Turn LLM Failure Detection</a></h3>
+        <p class="date"><time datetime="2026-09">Sep</time> – <time datetime="2026-11">Nov 2026</time></p>
+      </div>
+      <p class="project-meta"><em>Team Lead (Research Project)</em> | LLMs, Representation Learning, Temporal Modeling</p>
+      <p class="project-description">A framework for predicting instruction-following failures in multi-turn LLM interactions before response generation. ConShift employs a lightweight GRU-based temporal probe to model contextual shifts and refine predictions from a frozen current-turn predictor through history-dependent residual correction.</p>
+      <p>Achieved 94.83% AP and 83.47% AUROC, improving AUROC by 7.44 percentage points over the original probe.</p>
+    </article>
+    <article class="project">
+      <div class="entry-heading">
+        <h3><a href="https://github.com/mlindl23/joint-asr-endpoint-detection">Joint Speech Recognition and Endpoint Detection</a></h3>
+        <p class="date"><time datetime="2026-01">Jan</time> – <time datetime="2026-02">Feb 2026</time></p>
+      </div>
+      <p class="project-meta"><em>Team Lead</em> | Speech Processing, Computer Vision</p>
+      <p class="project-description">A multi-task speech processing system integrating automatic speech recognition and utterance endpoint detection through a shared ESPnet Conformer encoder. The model jointly optimizes CTC, attention, and endpoint detection objectives using LibriSpeech utterances concatenated with randomized pauses and background noise.</p>
+    </article>
+    <article class="project">
+      <div class="entry-heading">
+        <h3><a href="https://github.com/mlindl23/safeshot">SafeShot: Open-Vocabulary Detection for Safety Equipment Verification</a></h3>
+        <p class="date"><time datetime="2025-07">Jul 2025</time></p>
+      </div>
+      <p class="project-meta"><em>Sole Developer</em> | Computer Vision, VLMs, Object Detection, Test-Time Adaptation</p>
+      <p class="project-description">An open-vocabulary safety equipment detection and verification system integrating fine-tuned Grounding DINO, CoOp prompt learning with a frozen CLIP backbone, and residual feature adaptation. The system employs gradient-free online test-time adaptation for localization quality calibration under changing capture conditions.</p>
+      <p>3rd place at the Better World Idea Workshop.</p>
+    </article>
+  </section>
+</main>
+<footer class="container">
+  <p>&copy; 2026 Haewon Cho</p>
+</footer>
+</body>
+</html>
